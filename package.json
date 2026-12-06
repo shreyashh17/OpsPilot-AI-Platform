@@ -1,0 +1,13 @@
+{
+  "name": "opspilot-ai",
+  "version": "1.0.0",
+  "private": true,
+  "description": "OpsPilot AI – Intelligent Recurring Task & Escalation Management System for Allo Innoware",
+  "scripts": {
+    "dev:backend": "cd ai-service && uvicorn app.main:app --reload --port 8000",
+    "dev:frontend": "cd frontend && npm run dev",
+    "build:frontend": "cd frontend && npm run build",
+    "test:backend": "cd ai-service && pytest -v",
+    "seed:data": "python sample-data/generate_sample_data.py"
+  }
+}

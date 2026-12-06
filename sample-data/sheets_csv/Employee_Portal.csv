@@ -1,0 +1,5 @@
+Cycle ID,Task ID,Task Name,Assigned Employee,Due Date,Frequency,Status,Required Proof,Ticket ID Input,Daily Update Input,Screenshot Upload,Submit Completion Action
+T001-C001,T001,Daily Operations Update,Employee A,2026-12-06T21:11:19+05:30,Daily,Pending,WhatsApp Proof,,,,Submit Completion
+T002-C001,T002,Portal Task A,Employee B,2026-12-13T18:00:00+05:30,7-Day,Pending,Ticket ID,,,,Submit Completion
+T003-C001,T003,Portal Task B,Employee C,2026-12-21T18:00:00+05:30,15-Day,Pending,Ticket ID,,,,Submit Completion
+T004-C001,T004,Portal Task C,Employee D,2027-01-05T18:00:00+05:30,30-Day,Pending,Ticket ID,,,,Submit Completion

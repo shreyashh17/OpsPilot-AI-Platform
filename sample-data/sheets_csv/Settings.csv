@@ -1,0 +1,22 @@
+Setting Key,Setting Value
+EMPLOYEE_EMAIL_MAP,"{""Employee A"": ""employee.a@alloinnoware.com"", ""Employee B"": ""employee.b@alloinnoware.com"", ""Employee C"": ""employee.c@alloinnoware.com"", ""Employee D"": ""employee.d@alloinnoware.com""}"
+MANAGER_EMAIL,manager@alloinnoware.com
+LEADERSHIP_EMAIL,leadership@alloinnoware.com
+WORKING_DAYS,"[""Mon"", ""Tue"", ""Wed"", ""Thu"", ""Fri""]"
+HOLIDAYS,"[""2026-01-26"", ""2026-08-15"", ""2026-10-02"", ""2026-12-25""]"
+TIMEZONE,Asia/Kolkata
+DEFAULT_DUE_TIME,18:00
+GRACE_PERIOD_MINUTES,15
+MANAGER_ALERT_DELAY_MINUTES,15
+MANAGER_ACK_SLA_MINUTES,120
+LEADERSHIP_ESCALATION_SLA_MINUTES,240
+REMINDER_FREQUENCY_MINUTES,1440
+DEMO_MODE,True
+DEMO_MANAGER_ALERT_DELAY_MINUTES,1
+DEMO_MANAGER_ACK_SLA_MINUTES,2
+DEMO_LEADERSHIP_ESCALATION_SLA_MINUTES,4
+DEMO_REMINDER_FREQUENCY_MINUTES,5
+AI_PROOF_VALIDATION_ENABLED,True
+AI_CONFIDENCE_REVIEW_THRESHOLD,0.7
+TICKET_ID_REGEX,"^(TKT|INC|REQ|OPS)-\d{4}-\d{3,6}$"
+DASHBOARD_BASE_URL,http://localhost:5173

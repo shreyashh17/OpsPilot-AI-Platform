@@ -1,0 +1,5 @@
+Cycle ID,Task ID,Cycle Number,Due Date,Assigned Employee,Status,Created Timestamp,Completion Timestamp,Ticket ID,Completion Proof,Overdue Hours,Next Due Date,Validation Status
+T001-C001,T001,1,2026-12-06T21:11:19+05:30,Employee A,Pending,2026-12-06T13:11:19+05:30,,,,0.0,,Pending Submission
+T002-C001,T002,1,2026-12-13T18:00:00+05:30,Employee B,Pending,2026-12-06T13:11:19+05:30,,,,0.0,,Pending Submission
+T003-C001,T003,1,2026-12-21T18:00:00+05:30,Employee C,Pending,2026-12-06T13:11:19+05:30,,,,0.0,,Pending Submission
+T004-C001,T004,1,2027-01-05T18:00:00+05:30,Employee D,Pending,2026-12-06T13:11:19+05:30,,,,0.0,,Pending Submission

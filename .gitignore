@@ -1,0 +1,27 @@
+# Dependencies
+node_modules/
+frontend/node_modules/
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Environment & Secrets
+.env
+.env.local
+*.pem
+*.key
+
+# Build & Runtime Data
+frontend/dist/
+ai-service/data/sheets_store.json
+ai-service/data/drive_mock/
+ai-service/data/email_outbox.json
+ai-service/models/*.joblib
+.pytest_cache/
+
+# IDE & OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
