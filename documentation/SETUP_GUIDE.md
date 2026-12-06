@@ -37,6 +37,11 @@ npm run dev
 ```
 Open `http://localhost:5173`.
 
+The frontend uses the local FastAPI backend during development. Production builds load
+`VITE_API_BASE_URL` from the repository-root `.env.production`, which points to the
+deployed Render backend. If the backend URL changes, update that value or configure
+`VITE_API_BASE_URL` in the frontend hosting provider.
+
 ---
 
 ## 2. Production Google Workspace Deployment (Google Sheets + Apps Script + Drive + Gmail)
